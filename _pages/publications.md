@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-<b>Changes in the Coverage of East Asians in Historical American Print Media</b>
+<b>[Changes in the Coverage of East Asians in Historical American Print Media](https://anthology.ach.org/volumes/vol0007/changes-in-the-coverage-of-east-asians-in-historical/)</b>
 <br>
 Samir Rangwalla, <b>Shijia Liu</b>.
 In <i>Computational Humanities Research 2027 (CHR 2027)</i>.
